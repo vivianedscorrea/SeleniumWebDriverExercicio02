@@ -1,0 +1,22 @@
+Exercicio 02
+Automatize o preenchimento de um formulario de cadastro em uma pagina web. Insira informações ficticias nos campos. Exemplo: nome, email e senha.
+
+Passo a Passo
+1. Criei o projeto e configurar o pom.xml
+2. Adiconar o ChromeDriver ao resource.
+3. Criei BaseTest.java que é responsavel pela configuração inicial do ambiente de testes, como por exemplo, a definição do caminho do ChromeDriver, definição da URL onde 
+o ChromeDriver deve abrir, maximização da janela do navegador e o que fazer apos a conclusão dos testes. 
+4. Criei BasePO.java que é responsavel por associar os elementos das paginas aos seus identificadores com a anotação @FindBy.
+5. Criei MiroLoginPO.java onde mapeei ao elementos da pagina com a anotação @FindBy e criei os metodos pertinentes aos testes.
+6. Criei o MitoLoginTest.java onde: 
+    6.1 - Criei o @BeforeClass responsavel por navegar para pagina do miro. 
+    6.2 - Criei os testes utilizando os metodos criados no MiroLoginPO.java
+
+CASO DE TESTES 
+1. O sistema não deve deixar logar com email e senha vazios. As mensagens "O campo de e-mail está vazio. Digite seu e-mail." e "O campo da senha está vazio. Digite sua senha." devem ser exibidas na tentativa de login com esse padrão. - ok
+2. O sistema não deve deixar logar com o email vazio. A mensagem "O campo de e-mail está vazio. Digite seu e-mail." deve ser exibida na tentativa de login com esse padrão. - ok
+3. O sistema não deve deixar logar com a senha vazia. A mensagem "O campo da senha está vazio. Digite sua senha." deve ser exibida na tentativa de login com esse padrão. - ok
+4. O sistema não deve deixar logar com email e senha errados. A mensagem "Insira uma combinação de e-mail e senha válidos." deve ser exibida na tentativa de login com esse padrão. - ok
+5. O sistema não deve deixar logar com o email errado e senha certa. A mensagem "Insira uma combinação de e-mail e senha válidos." deve ser exibida na tentativa de login com esse padrão. - ok
+6. O sistema não deve deixar logar com a senha errada e email certo. A mensagem "Insira uma combinação de e-mail e senha válidos." deve ser exibida na tentativa de login com esse padrão. - ok
+7. Logar no sistema quando email e senha estiverem corretos. Validar utilziando a URL "https://miro.com/app/dashboard/". - ok
